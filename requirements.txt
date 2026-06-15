@@ -1,0 +1,16 @@
+# Aplicação web (Streamlit) + gráficos
+streamlit>=1.36
+plotly>=5.20
+pandas>=2.0
+
+# Backend de dados do app na nuvem (consulta o Parquet sem carregar tudo na RAM)
+duckdb>=1.0
+pyarrow>=15.0
+
+# Banco PostgreSQL local (ETL e backend local do app)
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+
+# Robô de extração (somente para get_data.py; não é usado pelo app)
+selenium>=4.20
+certifi>=2024.2.2

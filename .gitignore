@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs / temporários
+*.log
+
+# Dados brutos e consolidado (grandes; o app na nuvem usa o Parquet)
+data/raw/
+data/sample/
+data/*.csv
+
+# Mantém versionado o Parquet usado pelo app em nuvem:
+!data/producao_ambulatorial_sia.parquet
+
+# Segredos
+.streamlit/secrets.toml
